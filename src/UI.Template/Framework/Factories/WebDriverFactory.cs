@@ -53,6 +53,7 @@ public static class WebDriverFactory
         options.SetLoggingPreference(LogType.Browser, LogLevel.All);
         if (TestConfiguration.IsHeadless)
             AddArgument(options, "--headless=new");
+        AddArgument(options, "--no-sandbox");  
         AddArgument(options, "--remote-allow-origins=*");
         AddArgument(options, "--disable-dev-shm-usage");
         AddArgument(options, "--disable-search-engine-choice-screen");
