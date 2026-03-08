@@ -18,6 +18,11 @@ jobs:
         with:
           dotnet-version: '8.0.x'
 
+      - name: Install Chrome 145
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: '145'    
+
       - name: Restore dependencies
         run: dotnet restore
 
